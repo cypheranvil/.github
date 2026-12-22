@@ -1,48 +1,75 @@
-<div align="center">
+<a href="https://cypheranvil.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cypheranvil/.github/main/profile/assets/banner-dark.svg"><img src="https://raw.githubusercontent.com/cypheranvil/.github/main/profile/assets/banner-light.svg" alt="CypherAnvil. Hardened Code. Cybersecurity and cyberdefense." width="100%"></picture></a>
 
-# CypherAnvil
-
-**Software que resiste. | Software that resists.**
-
-[English](#english) • [Español](#español)
-
-[![Website](https://img.shields.io/badge/Web-cypheranvil.com-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://cypheranvil.com)
-[![YouTube](https://img.shields.io/badge/YouTube-@CypherAnvil-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/@CypherAnvil)
-[![X](https://img.shields.io/badge/X-@CypherAnvil-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/CypherAnvil)
-[![TikTok](https://img.shields.io/badge/TikTok-@cypheranvil-000000?style=flat-square&logo=tiktok&logoColor=white)](https://tiktok.com/@cypheranvil)
-
-</div>
-
----
+<p align="right"><a href="#english">English</a> &nbsp;·&nbsp; <a href="#español">Español</a></p>
 
 ## English
 
-**CypherAnvil** is a cybersecurity, cyberdefense, and critical software engineering organization focused on building resilient systems and rigorous technical education.
+**We build security software, and we publish the engineering behind it.**
 
-### Core Pillars
-- **Cybersecurity & Cyberdefense:** Threat analysis, detection engineering, hardening, and defensive architectures.
-- **Systems & Critical Software:** Low-level engineering, memory safety, and security tooling built in **Go**, **Rust**, and **Ada/SPARK**.
-- **Applied Cryptography & Research:** Cryptographic primitives, formal verification, and protocol analysis.
-- **Education, Books & Labs:** Structured courses, technical books, and hands-on repositories launching in **January 2027**.
+CypherAnvil is a cybersecurity and cyberdefense company. We write systems in memory-safe languages, study the cryptography they depend on, and teach both.
 
-### Ecosystem
-- **Website:** [cypheranvil.com](https://cypheranvil.com)
-- **Contact:** `contacto@cypheranvil.com`
-- **Security Policy:** See [SECURITY.md](../SECURITY.md) for responsible vulnerability disclosure.
+### Areas
 
----
+<table>
+<tr>
+<td width="88" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cypheranvil/.github/main/profile/assets/systems-dark.svg"><img src="https://raw.githubusercontent.com/cypheranvil/.github/main/profile/assets/systems-light.svg" alt="" width="56"></picture></td>
+<td><strong>Systems</strong><br>Security tooling and systems software in Rust, Go and Ada/SPARK.</td>
+</tr>
+<tr>
+<td width="88" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cypheranvil/.github/main/profile/assets/research-dark.svg"><img src="https://raw.githubusercontent.com/cypheranvil/.github/main/profile/assets/research-light.svg" alt="" width="56"></picture></td>
+<td><strong>Research</strong><br>Applied and post-quantum cryptography, authentication, authorization and formal verification.</td>
+</tr>
+<tr>
+<td width="88" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cypheranvil/.github/main/profile/assets/academy-dark.svg"><img src="https://raw.githubusercontent.com/cypheranvil/.github/main/profile/assets/academy-light.svg" alt="" width="56"></picture></td>
+<td><strong>Academy</strong><br>Courses, books and labs, from first principles to advanced practice.</td>
+</tr>
+<tr>
+<td width="88" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cypheranvil/.github/main/profile/assets/intel-dark.svg"><img src="https://raw.githubusercontent.com/cypheranvil/.github/main/profile/assets/intel-light.svg" alt="" width="56"></picture></td>
+<td><strong>Intel</strong><br>Vulnerabilities, advisories and security news, analysed and sourced.</td>
+</tr>
+</table>
+
+### Principles
+
+- **Safe by construction.** Eliminate a class of defects before trying to detect it.
+- **Verifiable.** Code ships with tests. Claims cite the standard, the paper or the measurement.
+- **Defensive.** Offensive techniques are studied only in our own or authorized environments.
+
+[Website](https://cypheranvil.com) &nbsp;·&nbsp; [YouTube](https://youtube.com/@CypherAnvil) &nbsp;·&nbsp; [X](https://x.com/CypherAnvil) &nbsp;·&nbsp; [Contact](mailto:contacto@cypheranvil.com) &nbsp;·&nbsp; [Report a vulnerability](https://github.com/cypheranvil/.github/blob/main/SECURITY.md)
+
+<br>
 
 ## Español
 
-**CypherAnvil** es una organización de ciberseguridad, ciberdefensa e ingeniería de software crítico enfocada en construir sistemas resilientes y formación técnica rigurosa.
+**Construimos software de seguridad y publicamos la ingeniería que lo sostiene.**
 
-### Pilares Principales
-- **Ciberseguridad y Ciberdefensa:** Análisis de amenazas, ingeniería de detección, *hardening* y arquitecturas defensivas.
-- **Sistemas y Software Crítico:** Ingeniería de bajo nivel, seguridad de memoria y herramientas de seguridad desarrolladas en **Go**, **Rust** y **Ada/SPARK**.
-- **Criptografía Aplicada e Investigación:** Primitivas criptográficas, verificación formal y análisis de protocolos.
-- **Educación, Libros y Laboratorios:** Cursos estructurados, libros técnicos y repositorios prácticos con lanzamiento oficial en **enero de 2027**.
+CypherAnvil es una empresa de ciberseguridad y ciberdefensa. Escribimos sistemas en lenguajes con seguridad de memoria, estudiamos la criptografía de la que dependen y enseñamos ambas cosas.
 
-### Ecosistema
-- **Sitio Web:** [cypheranvil.com](https://cypheranvil.com)
-- **Contacto:** `contacto@cypheranvil.com`
-- **Política de Seguridad:** Consulta [SECURITY.md](../SECURITY.md) para divulgación responsable de vulnerabilidades.
+### Áreas
+
+<table>
+<tr>
+<td width="88" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cypheranvil/.github/main/profile/assets/systems-dark.svg"><img src="https://raw.githubusercontent.com/cypheranvil/.github/main/profile/assets/systems-light.svg" alt="" width="56"></picture></td>
+<td><strong>Systems</strong><br>Herramientas de seguridad y software de sistemas en Rust, Go y Ada/SPARK.</td>
+</tr>
+<tr>
+<td width="88" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cypheranvil/.github/main/profile/assets/research-dark.svg"><img src="https://raw.githubusercontent.com/cypheranvil/.github/main/profile/assets/research-light.svg" alt="" width="56"></picture></td>
+<td><strong>Research</strong><br>Criptografía aplicada y poscuántica, autenticación, autorización y verificación formal.</td>
+</tr>
+<tr>
+<td width="88" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cypheranvil/.github/main/profile/assets/academy-dark.svg"><img src="https://raw.githubusercontent.com/cypheranvil/.github/main/profile/assets/academy-light.svg" alt="" width="56"></picture></td>
+<td><strong>Academy</strong><br>Cursos, libros y laboratorios, desde los fundamentos hasta la práctica avanzada.</td>
+</tr>
+<tr>
+<td width="88" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cypheranvil/.github/main/profile/assets/intel-dark.svg"><img src="https://raw.githubusercontent.com/cypheranvil/.github/main/profile/assets/intel-light.svg" alt="" width="56"></picture></td>
+<td><strong>Intel</strong><br>Vulnerabilidades, avisos y noticias de seguridad, analizados y con fuentes.</td>
+</tr>
+</table>
+
+### Principios
+
+- **Seguro por construcción.** Eliminar una clase de fallos antes que intentar detectarla.
+- **Verificable.** El código se publica con pruebas. Lo que afirmamos cita la norma, el artículo o la medición.
+- **Defensivo.** Las técnicas ofensivas se estudian solo en entornos propios o autorizados.
+
+[Web](https://cypheranvil.com) &nbsp;·&nbsp; [YouTube](https://youtube.com/@CypherAnvil) &nbsp;·&nbsp; [X](https://x.com/CypherAnvil) &nbsp;·&nbsp; [Contacto](mailto:contacto@cypheranvil.com) &nbsp;·&nbsp; [Reportar una vulnerabilidad](https://github.com/cypheranvil/.github/blob/main/SECURITY.md)

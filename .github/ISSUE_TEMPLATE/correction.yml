@@ -1,0 +1,33 @@
+name: "Content correction · Corrección de contenido"
+description: "An error in an article, book, course or lab. · Un error en un artículo, libro, curso o laboratorio."
+labels: ["documentation"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: "Where · Dónde"
+      description: "Link, or title and section. · Enlace, o título y sección."
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: "What is wrong · Qué está mal"
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: "Correction and source · Corrección y fuente"
+      description: "Cite the standard, paper or test. · Cita la norma, el artículo o la prueba."
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: "Before sending · Antes de enviar"
+      options:
+        - label: "This is not a security vulnerability. · Esto no es una vulnerabilidad de seguridad."
+          required: true
+        - label: "I searched existing issues. · Busqué en los issues existentes."
+          required: true

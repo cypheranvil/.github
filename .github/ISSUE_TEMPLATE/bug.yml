@@ -1,0 +1,40 @@
+name: "Bug · Fallo"
+description: "Something does not work as documented. · Algo no funciona como está documentado."
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: "What happens · Qué ocurre"
+      description: "Include what you expected. · Incluye qué esperabas."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce · Pasos para reproducirlo"
+      description: "The smallest example that fails. · El ejemplo mínimo que falla."
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "Version or commit · Versión o commit"
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: "Environment · Entorno"
+      description: "OS, architecture and compiler. · Sistema, arquitectura y compilador."
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: "Before sending · Antes de enviar"
+      options:
+        - label: "This is not a security vulnerability. · Esto no es una vulnerabilidad de seguridad."
+          required: true
+        - label: "I searched existing issues. · Busqué en los issues existentes."
+          required: true

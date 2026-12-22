@@ -1,0 +1,32 @@
+name: "Proposal · Propuesta"
+description: "Suggest a feature or an improvement. · Propón una función o una mejora."
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Problem · Problema"
+      description: "What you cannot do today. · Qué no puedes hacer hoy."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Proposal · Propuesta"
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "Alternatives · Alternativas"
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: "Before sending · Antes de enviar"
+      options:
+        - label: "This is not a security vulnerability. · Esto no es una vulnerabilidad de seguridad."
+          required: true
+        - label: "I searched existing issues. · Busqué en los issues existentes."
+          required: true

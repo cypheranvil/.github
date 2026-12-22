@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Vulnerability · Vulnerabilidad
+    url: https://github.com/cypheranvil/.github/blob/main/SECURITY.md
+    about: Do not open an issue. Follow the security policy. · No abras un issue. Sigue la política de seguridad.
+  - name: Services and contact · Servicios y contacto
+    url: https://cypheranvil.com
+    about: Questions about the company go through the website. · Las consultas sobre la empresa van por la web.
